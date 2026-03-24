@@ -1,0 +1,18 @@
+
+> my-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 555ms
+
+○ Compiling / ...
+ GET / 200 in 6.4s (next.js: 5.4s, application-code: 986ms)
+ GET /leads 200 in 915ms (next.js: 581ms, application-code: 334ms)
+ GET /detail 200 in 909ms (next.js: 643ms, application-code: 266ms)
+ GET /qualification 200 in 967ms (next.js: 729ms, application-code: 238ms)
+[browser] Image with src "https://lh3.googleusercontent.com/aida-public/AB6AXuB18k2DXwzNW0rftENDOIIawM_UOiZiqU-w7YqZl71pY2BNEop9kPB0L-vkIK_B1KM2hF_-GoNwjW2TPj-hCOhU2nJTe3xZAOulwlbway50GJVTbTBx-m8i76FuP2IRxbC5IYz9FP_mHDj-7Vax3wLvECVILLaBClsJllXbWZpvAtFuO9mcZbFxfmgwP2G8O-plL6HMIVafkFwvQaPSd30FFUjpuXdYgYVhxcN2FGcJtb7JAn4HfuqXT5B1VQ4XwpnwoBGK_1jgFnWu" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+✓ Compiled in 83ms
+✓ Compiled in 50ms
